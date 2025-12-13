@@ -110,9 +110,7 @@ class TestCreateAnomalie:
 class TestGetAnomalie:
     """Tests for GET /api/v2/anomalie-adresse/{id} endpoint."""
 
-    def test_get_anomalie_success(
-        self, client: TestClient, sample_anomalie_data: dict
-    ):
+    def test_get_anomalie_success(self, client: TestClient, sample_anomalie_data: dict):
         """Test getting an existing anomalie."""
         # Create anomalie first
         create_response = client.post(

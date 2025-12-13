@@ -48,9 +48,7 @@ def get_anomalie(db: Session, anomalie_id: int) -> AnomalieAdresse | None:
     return db.query(AnomalieAdresse).filter(AnomalieAdresse.id == anomalie_id).first()
 
 
-def get_anomalies(
-    db: Session, skip: int = 0, limit: int = 50
-) -> list[AnomalieAdresse]:
+def get_anomalies(db: Session, skip: int = 0, limit: int = 50) -> list[AnomalieAdresse]:
     """
     Get a list of anomalies with pagination.
 

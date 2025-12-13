@@ -20,9 +20,7 @@ class BuildingBase(BaseModel):
 class AnomalieAdresseCreate(BaseModel):
     """Schema for creating an address anomaly (POST request)."""
 
-    anomalie_type: AnomalieType = Field(
-        ..., description="Type d'anomalie d'adresse"
-    )
+    anomalie_type: AnomalieType = Field(..., description="Type d'anomalie d'adresse")
     description: str = Field(
         ..., min_length=1, max_length=2000, description="Description de l'anomalie"
     )
