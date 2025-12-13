@@ -56,3 +56,9 @@ htmlcov/
 # OS
 .DS_Store
 Thumbs.db
+
+# Reference documentation (not part of deliverables)
+docs/*.pdf
+docs/*.docx
+docs/*.png
+all.md
